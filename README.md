@@ -197,6 +197,7 @@ A curated directory of software products built and run by independent makers and
 - [Epic React](https://www.epicreact.dev/) - Workshop-style course on building React applications. ([Read more](/details/epic-react.md))
 - [Execute Program](https://www.executeprogram.com/) - Interactive lessons on programming languages that review material with spaced repetition. ([Read more](/details/execute-program.md))
 - [Frontend Mentor](https://www.frontendmentor.io/) - Coding challenges with design files for practising front-end skills. ([Read more](/details/frontend-mentor.md))
+- [JLPT Read](https://jlptread.com/) - Graded Japanese reading library (JLPT N5–N1) with spoken audio, toggleable furigana, kanji stroke animations, and printable worksheets. ([Read more](/details/jlpt-read.md)) `Freemium`
 - [Keybr](https://www.keybr.com/) - Typing practice site that adapts lessons to your weak keys. ([Read more](/details/keybr.md)) `Open Source`
 - [Language Reactor](https://www.languagereactor.com/) - Browser extension for learning languages from YouTube and Netflix subtitles. ([Read more](/details/language-reactor.md))
 - [Laracasts](https://laracasts.com/) - Video tutorials on PHP, Laravel and web development. ([Read more](/details/laracasts.md))
