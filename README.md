@@ -7,7 +7,7 @@ A curated directory of software products built and run by independent makers and
 - [AI Tools (26)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
-- [Design & Media (27)](#design--media)
+- [Design & Media (28)](#design--media)
 - [Developer Tools (62)](#developer-tools)
 - [Education (18)](#education)
 - [Finance & Business (25)](#finance--business)
@@ -121,6 +121,7 @@ A curated directory of software products built and run by independent makers and
 - [Shotcut](https://www.shotcut.org/) - Open-source cross-platform video editor. ([Read more](/details/shotcut.md)) `Open Source`
 - [Shots](https://shots.so/) - Web app that builds styled mockups from screenshots. ([Read more](/details/shots.md)) `Screenshots`
 - [TinyPNG](https://tinypng.com/) - Web service for compressing PNG, JPEG and WebP images. ([Read more](/details/tinypng.md)) `Freemium` `Web App`
+- [Vidmoat](https://vidmoat.com/) - Agentic AI video editor: describe the video and its agent edits your footage on a real, editable timeline. ([Read more](/details/vidmoat.md)) `AI-Powered` `Freemium` `Web App`
 
 ## Developer Tools
 
