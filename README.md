@@ -13,7 +13,7 @@ A curated directory of software products built and run by independent makers and
 - [Finance & Business (25)](#finance--business)
 - [Marketing & SEO (42)](#marketing--seo)
 - [Other Software (29)](#other-software)
-- [Productivity (55)](#productivity)
+- [Productivity (56)](#productivity)
 - [Writing & Content (18)](#writing--content)
 
 
@@ -338,6 +338,7 @@ A curated directory of software products built and run by independent makers and
 - [Joplin](https://joplinapp.org/) - Open-source note-taking app with Markdown and end-to-end encrypted sync. ([Read more](/details/joplin.md))
 - [Karakeep](https://karakeep.com/) - Self-hostable bookmark manager that tags and summarises saved links. ([Read more](/details/karakeep.md)) `Open Source` `Self-Hosted` `Freemium`
 - [Keyboard Maestro](https://www.keyboardmaestro.com/) - Mac automation tool that triggers macros from hotkeys, schedules and events. ([Read more](/details/keyboard-maestro.md)) `Mac App`
+- [Klakk](https://tryklakk.com/) - Desktop app that plays mechanical keyboard sounds as you type on Mac or Windows, with 14 sound packs you can preview in the browser. ([Read more](/details/klakk.md)) `Desktop App` `Mac App`
 - [Linkwarden](https://linkwarden.app/) - Collaborative bookmark manager that archives pages you save. ([Read more](/details/linkwarden.md)) `Open Source` `Self-Hosted`
 - [LookAway](https://lookaway.com/) - Break reminder app for Mac that eases eye strain. ([Read more](/details/lookaway.md)) `Mac App`
 - [Lunar](https://lunar.fyi/) - Mac app for controlling external monitor brightness and volume from the keyboard. ([Read more](/details/lunar.md)) `Open Source` `Mac App`
