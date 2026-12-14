@@ -13,7 +13,7 @@ A curated directory of software products built and run by independent makers and
 - [Finance & Business (25)](#finance--business)
 - [Marketing & SEO (42)](#marketing--seo)
 - [Other Software (29)](#other-software)
-- [Productivity (56)](#productivity)
+- [Productivity (57)](#productivity)
 - [Writing & Content (18)](#writing--content)
 
 
@@ -326,6 +326,7 @@ A curated directory of software products built and run by independent makers and
 - [Espanso](https://espanso.org/) - Cross-platform text expander written in Rust. ([Read more](/details/espanso.md)) `Open Source`
 - [Fantastical](https://flexibits.com/fantastical) - Calendar app for Apple devices with natural-language event entry. ([Read more](/details/fantastical.md)) `Apple Devices`
 - [Feedbin](https://feedbin.com/) - Hosted RSS reader with newsletters, search and a public API. ([Read more](/details/feedbin.md)) `Open Source` `RSS`
+- [FileToLink](https://filetolink.app/) - Turn any file into a link; recipients need no account. Free up to 10 MB, paid plans from $3/month. ([Read more](/details/filetolink.md)) `Freemium` `Web App`
 - [Focusmate](https://www.focusmate.com/) - Online coworking service that pairs you with a partner for a focused session. ([Read more](/details/focusmate.md)) `Freemium`
 - [Forest](https://www.forestapp.cc/) - Focus timer app that grows a virtual tree while you stay off your phone. ([Read more](/details/forest.md))
 - [Formspark](https://formspark.io/) - Form backend for static websites that collects submissions without server code. ([Read more](/details/formspark.md)) `API` `Forms`
