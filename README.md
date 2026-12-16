@@ -4,7 +4,7 @@ A curated directory of software products built and run by independent makers and
 
 ## 📑 Table of Contents
 
-- [AI Tools (26)](#ai-tools)
+- [AI Tools (27)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
 - [Design & Media (28)](#design--media)
@@ -19,6 +19,7 @@ A curated directory of software products built and run by independent makers and
 
 ## AI Tools
 
+- [ActNow](https://actnow.dev/) - Local-first native Mac apps for email, voice notes, color picking, and on-device audio synthesis. ([Read more](/details/actnow.md)) `Mac App` `AI-Powered`
 - [Aider](https://aider.chat/) - Terminal-based AI pair-programming tool that edits code in a local git repository. ([Read more](/details/aider.md)) `Open Source` `AI-Powered`
 - [Brandmark](https://brandmark.io/) - AI logo maker that generates brand marks from keywords. ([Read more](/details/brandmark.md)) `AI-Powered`
 - [Chatbase](https://www.chatbase.co/) - Builds chatbots trained on your own content for websites. ([Read more](/details/chatbase.md)) `Support`
