@@ -7,7 +7,7 @@ A curated directory of software products built and run by independent makers and
 - [AI Tools (26)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
-- [Design & Media (28)](#design--media)
+- [Design & Media (29)](#design--media)
 - [Developer Tools (62)](#developer-tools)
 - [Education (18)](#education)
 - [Finance & Business (25)](#finance--business)
@@ -115,6 +115,7 @@ A curated directory of software products built and run by independent makers and
 - [Presentify](https://presentifyapp.com/) - Mac app for drawing and highlighting on screen during presentations. ([Read more](/details/presentify.md)) `Mac App`
 - [Realtime Colors](https://www.realtimecolors.com/) - Previews colour and font choices on a live example page. ([Read more](/details/realtime-colors.md)) `Freemium` `Web App`
 - [Reaper](https://www.reaper.fm/) - Digital audio workstation with a discounted licence for small users. ([Read more](/details/reaper.md))
+- [Refto](https://refto.one/) - Local-first Mac visual reference and moodboard library with on-device semantic search. ([Read more](/details/refto.md)) `Mac App` `Screenshots`
 - [Rotato](https://rotato.app/) - Mac app for creating animated 3D device mockups for videos and images. ([Read more](/details/rotato.md)) `Mac App`
 - [Screen Studio](https://screen.studio/) - Mac screen recorder that adds automatic zoom, cursor smoothing and backgrounds. ([Read more](/details/screen-studio.md)) `Mac App`
 - [Shortshort](https://www.shortshort.io/) - Turns long videos into vertical short clips with captions. ([Read more](/details/shortshort.md)) `Freemium`
