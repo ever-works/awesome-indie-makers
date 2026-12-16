@@ -9,7 +9,7 @@ A curated directory of software products built and run by independent makers and
 - [Communication (16)](#communication)
 - [Design & Media (28)](#design--media)
 - [Developer Tools (62)](#developer-tools)
-- [Education (18)](#education)
+- [Education (19)](#education)
 - [Finance & Business (25)](#finance--business)
 - [Marketing & SEO (42)](#marketing--seo)
 - [Other Software (29)](#other-software)
@@ -204,6 +204,7 @@ A curated directory of software products built and run by independent makers and
 - [Laracasts](https://laracasts.com/) - Video tutorials on PHP, Laravel and web development. ([Read more](/details/laracasts.md))
 - [Mochi](https://mochi.cards/) - Spaced-repetition flashcard app that uses Markdown cards. ([Read more](/details/mochi.md)) `Freemium`
 - [Monkeytype](https://monkeytype.com/) - Minimalist typing test with many customisation options. ([Read more](/details/monkeytype.md)) `Open Source`
+- [NOVIP](https://novip.site/) - Free no-login toolbox for university students: 101 entries (PDF, ID photo, grade calculation, spreadsheets), files processed locally in the browser. Built by a veterinary student with AI agents. ([Read more](/details/novip.md)) `Open Source`
 - [Readlang](https://readlang.com/) - Language-learning tool that translates words while you read web pages. ([Read more](/details/readlang.md)) `Freemium`
 - [Satori Reader](https://www.satorireader.com/) - Graded Japanese reading material with audio and inline explanations. ([Read more](/details/satori-reader.md)) `Freemium`
 - [Total TypeScript](https://www.totaltypescript.com/) - Training courses and tutorials on TypeScript. ([Read more](/details/total-typescript.md))
