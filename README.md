@@ -7,13 +7,13 @@ A curated directory of software products built and run by independent makers and
 - [AI Tools (26)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
-- [Design & Media (28)](#design--media)
+- [Design & Media (29)](#design--media)
 - [Developer Tools (62)](#developer-tools)
 - [Education (18)](#education)
 - [Finance & Business (25)](#finance--business)
-- [Marketing & SEO (42)](#marketing--seo)
+- [Marketing & SEO (43)](#marketing--seo)
 - [Other Software (29)](#other-software)
-- [Productivity (57)](#productivity)
+- [Productivity (58)](#productivity)
 - [Writing & Content (18)](#writing--content)
 
 
@@ -98,6 +98,7 @@ A curated directory of software products built and run by independent makers and
 - [Bannerbear](https://www.bannerbear.com/) - API and no-code tool that generates images and videos from templates. ([Read more](/details/bannerbear.md)) `API` `Image Generation`
 - [Cap](https://cap.so/) - Open-source screen recorder with instant shareable links. ([Read more](/details/cap.md)) `Open Source` `Freemium`
 - [Coolors](https://coolors.co/) - Colour palette generator for designers. ([Read more](/details/coolors.md)) `Freemium` `Web App`
+- [CueLens](https://cuelens.pages.dev/) - Floating teleprompter for iPhone that shows a script over other camera and meeting apps, scrolls with the speaker's voice and burns captions into 4K recordings. ([Read more](/details/cuelens.md)) `Freemium` `Apple Devices`
 - [FaceScreen](https://facescreen.app/) - Mac app that shows your webcam as an overlay on screen. ([Read more](/details/facescreen.md)) `Mac App`
 - [Gifski](https://gif.ski/) - Converts video to high-quality GIF animations on Mac. ([Read more](/details/gifski.md)) `Open Source`
 - [Haikei](https://haikei.app/) - Generator for SVG backgrounds and shapes for web designs. ([Read more](/details/haikei.md)) `Web App`
@@ -240,6 +241,7 @@ A curated directory of software products built and run by independent makers and
 ## Marketing & SEO
 
 - [Autoposting](https://autoposting.ai/) - AI tool that drafts and schedules social posts in your voice. ([Read more](/details/autoposting.md)) `Freemium` `AI-Powered` `Social Media`
+- [BulkPublish](https://www.bulkpublish.com/) - Social media scheduler that publishes posts to 15 networks from one calendar, with a shared inbox, comment replies and analytics. ([Read more](/details/bulkpublish.md)) `Freemium` `Scheduling` `Social Media` `API` `Web App`
 - [Calibre](https://calibreapp.com/) - Site performance monitoring with budgets and Core Web Vitals reports. ([Read more](/details/calibre.md)) `Monitoring`
 - [DebugBear](https://www.debugbear.com/) - Monitors page speed, Core Web Vitals and SEO scores over time. ([Read more](/details/debugbear.md)) `Monitoring`
 - [Famewall](https://famewall.io/) - Builds a wall of love from customer testimonials. ([Read more](/details/famewall.md)) `Freemium`
@@ -371,6 +373,7 @@ A curated directory of software products built and run by independent makers and
 - [tingdo](https://tingdo.app/) - Task manager based on the Getting Things Done method. ([Read more](/details/tingdo.md)) `Freemium`
 - [Tot](https://tot.rocks/) - Small Mac and iOS app that holds seven colour-coded text dots for quick notes. ([Read more](/details/tot.md)) `Mac App`
 - [Typora](https://typora.io/) - Markdown editor that renders as you type in a single view. ([Read more](/details/typora.md))
+- [VeloSign](https://velosign.pages.dev/) - iPhone app that signs and fills PDFs on the device, scans paper signatures, moves files to a computer over local Wi-Fi and adds a SHA-256 certificate of completion. ([Read more](/details/velosign.md)) `Freemium` `Apple Devices` `Privacy`
 - [Wallabag](https://wallabag.org/) - Self-hostable read-it-later app that saves article text for offline reading. ([Read more](/details/wallabag.md))
 - [Yellow Tomato](https://yellowtomato.app/) - Pomodoro timer that blocks distracting sites during focus sessions. ([Read more](/details/yellow-tomato.md))
 
