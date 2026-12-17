@@ -4,21 +4,22 @@ A curated directory of software products built and run by independent makers and
 
 ## 📑 Table of Contents
 
-- [AI Tools (26)](#ai-tools)
+- [AI Tools (27)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
-- [Design & Media (29)](#design--media)
+- [Design & Media (30)](#design--media)
 - [Developer Tools (62)](#developer-tools)
-- [Education (18)](#education)
+- [Education (19)](#education)
 - [Finance & Business (25)](#finance--business)
 - [Marketing & SEO (43)](#marketing--seo)
 - [Other Software (29)](#other-software)
-- [Productivity (58)](#productivity)
+- [Productivity (59)](#productivity)
 - [Writing & Content (18)](#writing--content)
 
 
 ## AI Tools
 
+- [ActNow](https://actnow.dev/) - Native Mac apps for mail, meeting notes, voice input, text to speech and colour picking, with the AI models running on the Mac; two of them are free and open source, the rest are bought once. ([Read more](/details/actnow.md)) `Mac App` `AI-Powered` `Privacy` `Open Source`
 - [Aider](https://aider.chat/) - Terminal-based AI pair-programming tool that edits code in a local git repository. ([Read more](/details/aider.md)) `Open Source` `AI-Powered`
 - [Brandmark](https://brandmark.io/) - AI logo maker that generates brand marks from keywords. ([Read more](/details/brandmark.md)) `AI-Powered`
 - [Chatbase](https://www.chatbase.co/) - Builds chatbots trained on your own content for websites. ([Read more](/details/chatbase.md)) `Support`
@@ -116,6 +117,7 @@ A curated directory of software products built and run by independent makers and
 - [Presentify](https://presentifyapp.com/) - Mac app for drawing and highlighting on screen during presentations. ([Read more](/details/presentify.md)) `Mac App`
 - [Realtime Colors](https://www.realtimecolors.com/) - Previews colour and font choices on a live example page. ([Read more](/details/realtime-colors.md)) `Freemium` `Web App`
 - [Reaper](https://www.reaper.fm/) - Digital audio workstation with a discounted licence for small users. ([Read more](/details/reaper.md))
+- [Refto](https://refto.one/) - Mac library for collected references (images, videos, PDFs and web pages) that finds items by what they show and say, with AI that runs on the Mac and a browser extension to save from the web. ([Read more](/details/refto.md)) `Mac App` `AI-Powered` `Screenshots` `Privacy`
 - [Rotato](https://rotato.app/) - Mac app for creating animated 3D device mockups for videos and images. ([Read more](/details/rotato.md)) `Mac App`
 - [Screen Studio](https://screen.studio/) - Mac screen recorder that adds automatic zoom, cursor smoothing and backgrounds. ([Read more](/details/screen-studio.md)) `Mac App`
 - [Shortshort](https://www.shortshort.io/) - Turns long videos into vertical short clips with captions. ([Read more](/details/shortshort.md)) `Freemium`
@@ -205,6 +207,7 @@ A curated directory of software products built and run by independent makers and
 - [Laracasts](https://laracasts.com/) - Video tutorials on PHP, Laravel and web development. ([Read more](/details/laracasts.md))
 - [Mochi](https://mochi.cards/) - Spaced-repetition flashcard app that uses Markdown cards. ([Read more](/details/mochi.md)) `Freemium`
 - [Monkeytype](https://monkeytype.com/) - Minimalist typing test with many customisation options. ([Read more](/details/monkeytype.md)) `Open Source`
+- [NOVIP](https://novip.site/) - Free toolbox of about 100 browser tools for university students, for PDFs, ID photos, images, spreadsheets, grade calculations and thesis formatting, with no sign-up and files processed in the browser where possible. ([Read more](/details/novip.md)) `Open Source` `Privacy` `Web App`
 - [Readlang](https://readlang.com/) - Language-learning tool that translates words while you read web pages. ([Read more](/details/readlang.md)) `Freemium`
 - [Satori Reader](https://www.satorireader.com/) - Graded Japanese reading material with audio and inline explanations. ([Read more](/details/satori-reader.md)) `Freemium`
 - [Total TypeScript](https://www.totaltypescript.com/) - Training courses and tutorials on TypeScript. ([Read more](/details/total-typescript.md))
@@ -337,6 +340,7 @@ A curated directory of software products built and run by independent makers and
 - [Greetigo](https://greetigo.com/) - Tracks team birthdays and work anniversaries and emails reminders. ([Read more](/details/greetigo.md)) `Freemium`
 - [Hazel](https://www.noodlesoft.com/) - Mac utility that organises files automatically according to rules you set. ([Read more](/details/hazel.md)) `Mac App`
 - [HeyForm](https://heyform.net/) - Open-source conversational form builder. ([Read more](/details/heyform.md)) `Open Source` `Forms`
+- [InlineStyle](https://www.inlinestyle.it/) - Ad-free cloud hosted in the EU that bundles open-source apps for files, documents, photos, video, music, email, notes, tasks, games and a personal website under one subscription. ([Read more](/details/inlinestyle.md)) `Freemium` `Privacy` `Web App`
 - [Inoreader](https://www.inoreader.com/) - RSS reader and content monitoring service with rules and filters. ([Read more](/details/inoreader.md)) `Freemium` `RSS`
 - [Joplin](https://joplinapp.org/) - Open-source note-taking app with Markdown and end-to-end encrypted sync. ([Read more](/details/joplin.md))
 - [Karakeep](https://karakeep.com/) - Self-hostable bookmark manager that tags and summarises saved links. ([Read more](/details/karakeep.md)) `Open Source` `Self-Hosted` `Freemium`
