@@ -324,6 +324,7 @@ A curated directory of software products built and run by independent makers and
 - [Alfred](https://www.alfredapp.com/) - Mac launcher and automation app with workflows, clipboard history and snippets. ([Read more](/details/alfred.md)) `Mac App`
 - [Basin](https://usebasin.com/) - Form endpoint service with spam filtering for static sites. ([Read more](/details/basin.md)) `Freemium` `API` `Forms`
 - [Bear](https://bear.app/) - Markdown-capable note-taking app for Apple devices. ([Read more](/details/bear.md)) `Apple Devices`
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [BetterTouchTool](https://folivora.ai/) - Mac tool for customising trackpad gestures, keyboard shortcuts and window snapping. ([Read more](/details/bettertouchtool.md)) `Mac App`
 - [CleanShot X](https://cleanshot.com/) - Mac app for capturing screenshots and screen recordings with annotation tools. ([Read more](/details/cleanshot-x.md)) `Screenshots` `Mac App`
 - [Cold Turkey](https://getcoldturkey.com/) - Blocks distracting sites and apps on a schedule on Windows and Mac. ([Read more](/details/cold-turkey.md))
