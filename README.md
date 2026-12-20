@@ -10,10 +10,10 @@ A curated directory of software products built and run by independent makers and
 - [Design & Media (30)](#design--media)
 - [Developer Tools (62)](#developer-tools)
 - [Education (19)](#education)
-- [Finance & Business (25)](#finance--business)
+- [Finance & Business (26)](#finance--business)
 - [Marketing & SEO (43)](#marketing--seo)
 - [Other Software (29)](#other-software)
-- [Productivity (59)](#productivity)
+- [Productivity (60)](#productivity)
 - [Writing & Content (18)](#writing--content)
 
 
@@ -217,6 +217,7 @@ A curated directory of software products built and run by independent makers and
 
 - [Actual Budget](https://actualbudget.org/) - Local-first, open-source personal budgeting app with optional sync. ([Read more](/details/actual-budget.md)) `Open Source`
 - [Akaunting](https://akaunting.com/) - Open-source online accounting software for small businesses. ([Read more](/details/akaunting.md)) `Freemium`
+- [Appbooks](https://oktaspot.com/appbooks/) - Browser bookkeeping tool for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book with CSV, Xero and QuickBooks exports. Files stay on the device. ([Read more](/details/appbooks.md)) `Freemium` `Web App` `Privacy`
 - [Buy Me a Coffee](https://buymeacoffee.com/) - Lets creators accept supporter payments, memberships and sell digital products. ([Read more](/details/buy-me-a-coffee.md))
 - [Dialbrew](https://dialbrew.com/) - Operations platform for appointment-setting and SDR agencies. ([Read more](/details/dialbrew.md))
 - [EspoCRM](https://www.espocrm.com/) - Open-source CRM that can be self-hosted or used as a hosted service. ([Read more](/details/espocrm.md)) `Open Source`
@@ -368,6 +369,7 @@ A curated directory of software products built and run by independent makers and
 - [Remember The Milk](https://www.rememberthemilk.com/) - Task management and reminder service available on the web and mobile. ([Read more](/details/remember-the-milk.md))
 - [SavvyCal](https://savvycal.com/) - Meeting scheduling tool that overlays the invitee's calendar on yours. ([Read more](/details/savvycal.md)) `Freemium` `Scheduling`
 - [Scribbble](https://www.scribbble.app/) - Screen annotation app for presenters and educators. ([Read more](/details/scribbble.md)) `Mac App`
+- [Sidefill](https://apps.apple.com/app/id6830004679) - Safari extension for the iPhone Duo that lays out phone-width pages across the full outer display while keeping links and buttons clear of Safari's side controls. ([Read more](/details/sidefill.md)) `Apple Devices` `Privacy`
 - [Soulver](https://soulver.app/) - Notepad-style calculator that understands text and numbers together. ([Read more](/details/soulver.md)) `Mac App`
 - [Super Productivity](https://super-productivity.com/) - Open-source to-do app with time tracking and issue tracker integrations. ([Read more](/details/super-productivity.md)) `Open Source` `Freemium`
 - [Tally](https://tally.so/) - Form builder that works like a document and has a free plan. ([Read more](/details/tally.md)) `Freemium` `Forms`
