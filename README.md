@@ -13,7 +13,7 @@ A curated directory of software products built and run by independent makers and
 - [Finance & Business (26)](#finance--business)
 - [Marketing & SEO (43)](#marketing--seo)
 - [Other Software (29)](#other-software)
-- [Productivity (60)](#productivity)
+- [Productivity (61)](#productivity)
 - [Writing & Content (18)](#writing--content)
 
 
@@ -367,6 +367,7 @@ A curated directory of software products built and run by independent makers and
 - [Readwise](https://readwise.io/) - Collects highlights from books and articles and resurfaces them for review. ([Read more](/details/readwise.md)) `Freemium`
 - [Rectangle](https://rectangleapp.com/) - Mac window manager that moves and resizes windows with keyboard shortcuts. ([Read more](/details/rectangle.md)) `Open Source` `Mac App`
 - [Remember The Milk](https://www.rememberthemilk.com/) - Task management and reminder service available on the web and mobile. ([Read more](/details/remember-the-milk.md))
+- [ReMynd](https://remyndai.com/) - Desktop app for Mac and Windows that records the screen and calls, makes them searchable with the index kept on the computer by default, and gives AI agents such as Claude Code and Codex a memory of the user's work through a local MCP server and CLI. ([Read more](/details/remynd.md)) `Desktop App` `Freemium` `AI-Powered`
 - [SavvyCal](https://savvycal.com/) - Meeting scheduling tool that overlays the invitee's calendar on yours. ([Read more](/details/savvycal.md)) `Freemium` `Scheduling`
 - [Scribbble](https://www.scribbble.app/) - Screen annotation app for presenters and educators. ([Read more](/details/scribbble.md)) `Mac App`
 - [Sidefill](https://apps.apple.com/app/id6830004679) - Safari extension for the iPhone Duo that lays out phone-width pages across the full outer display while keeping links and buttons clear of Safari's side controls. ([Read more](/details/sidefill.md)) `Apple Devices` `Privacy`
