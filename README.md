@@ -355,7 +355,7 @@ A curated directory of software products built and run by independent makers and
 - [Mimestream](https://mimestream.com/) - Native Mac email client built for Gmail. ([Read more](/details/mimestream.md)) `Mac App`
 - [MindNode](https://www.mindnode.com/) - Mind-mapping app for Mac, iPhone and iPad. ([Read more](/details/mindnode.md)) `Apple Devices`
 - [Miniflux](https://miniflux.app/) - Minimalist, self-hostable RSS reader written in Go. ([Read more](/details/miniflux.md)) `Open Source` `Self-Hosted` `RSS`
-- [minulo](https://minulo.app/) - Blocks short-form video feeds on phones and Mac. ([Read more](/details/minulo.md))
+- [minulo](https://minulo.app/en/) - App for iPhone, Android and Mac that hides Instagram Reels, YouTube Shorts and other short-video feeds while messages, search and regular videos keep working. ([Read more](/details/minulo.md)) `Freemium` `Apple Devices` `Social Media`
 - [Moom](https://manytricks.com/moom/) - Mac utility for moving and zooming windows into saved layouts. ([Read more](/details/moom.md)) `Mac App`
 - [NetNewsWire](https://netnewswire.com/) - Free, open-source RSS reader for Mac and iOS. ([Read more](/details/netnewswire.md)) `Open Source` `RSS`
 - [NewsBlur](https://www.newsblur.com/) - Open-source RSS reader that can train filters from stories you like. ([Read more](/details/newsblur.md)) `Open Source` `Freemium` `RSS`
