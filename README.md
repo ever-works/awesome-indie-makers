@@ -10,11 +10,11 @@ A curated directory of software products built and run by independent makers and
 - [Design & Media (30)](#design--media)
 - [Developer Tools (62)](#developer-tools)
 - [Education (19)](#education)
-- [Finance & Business (26)](#finance--business)
-- [Marketing & SEO (43)](#marketing--seo)
+- [Finance & Business (28)](#finance--business)
+- [Marketing & SEO (44)](#marketing--seo)
 - [Other Software (29)](#other-software)
-- [Productivity (61)](#productivity)
-- [Writing & Content (18)](#writing--content)
+- [Productivity (62)](#productivity)
+- [Writing & Content (19)](#writing--content)
 
 
 ## AI Tools
@@ -219,6 +219,8 @@ A curated directory of software products built and run by independent makers and
 - [Akaunting](https://akaunting.com/) - Open-source online accounting software for small businesses. ([Read more](/details/akaunting.md)) `Freemium`
 - [Appbooks](https://oktaspot.com/appbooks/) - Browser bookkeeping tool for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book with CSV, Xero and QuickBooks exports. Files stay on the device. ([Read more](/details/appbooks.md)) `Freemium` `Web App` `Privacy`
 - [Buy Me a Coffee](https://buymeacoffee.com/) - Lets creators accept supporter payments, memberships and sell digital products. ([Read more](/details/buy-me-a-coffee.md))
+- [CertWeekly](https://certweekly.com/) - CertWeekly is a web app that turns a weekly timesheet CSV into the WH-347 certified payroll report for US public-works subcontractors, with prevailing-wage warnings and a free WH-347 form filler. ([Read more](/details/certweekly.md)) `Web App`
+- [CPO ROI](https://cporoi.com/) - Browser calculator for planning EV charging sites in Finland and the Netherlands. It fills in grid fees and taxes from official tariffs and shows payback time, yearly return and the lowest price per kWh that works, with a PDF report that cites every official figure. Calculations stay on the device. ([Read more](/details/cpo-roi.md)) `Web App` `Privacy`
 - [Dialbrew](https://dialbrew.com/) - Operations platform for appointment-setting and SDR agencies. ([Read more](/details/dialbrew.md))
 - [EspoCRM](https://www.espocrm.com/) - Open-source CRM that can be self-hosted or used as a hosted service. ([Read more](/details/espocrm.md)) `Open Source`
 - [Fakturcho](https://www.fakturcho.com/) - Invoicing tool for Bulgarian businesses that issues invoices, pro formas, credit and debit notes and quotes to local legal requirements, billed per document. ([Read more](/details/fakturcho.md))
@@ -276,6 +278,7 @@ A curated directory of software products built and run by independent makers and
 - [Sender](https://www.sender.net/) - Email and SMS marketing platform with a free plan. ([Read more](/details/sender.md)) `Freemium`
 - [Sendy](https://sendy.co/) - Self-hosted email newsletter application that sends through Amazon SES. ([Read more](/details/sendy.md)) `Self-Hosted` `Freemium`
 - [Senja](https://senja.io/) - Collects and displays customer testimonials with embeddable widgets. ([Read more](/details/senja.md)) `Freemium`
+- [Səda Ads](https://sedaads.com/en/) - Self-serve pay-per-click ad network for small websites and Telegram channels. Advertisers pay only for counted clicks from $0.02 with country, device and hour targeting; website owners earn 60% of click revenue with one line of code, channel owners 45% through tracked sponsor links. ([Read more](/details/seda-ads.md)) `Web App`
 - [Short.io](https://short.io/) - Branded link shortener with custom domains and click analytics. ([Read more](/details/short-io.md)) `Freemium`
 - [Sitewalk](https://sitewalkseo.com/) - Technical SEO audits delivered inside ChatGPT. ([Read more](/details/sitewalk.md)) `Freemium` `SEO`
 - [Sleekplan](https://sleekplan.com/) - Collects user feedback and publishes roadmaps and changelogs. ([Read more](/details/sleekplan.md)) `Freemium`
@@ -357,6 +360,7 @@ A curated directory of software products built and run by independent makers and
 - [Miniflux](https://miniflux.app/) - Minimalist, self-hostable RSS reader written in Go. ([Read more](/details/miniflux.md)) `Open Source` `Self-Hosted` `RSS`
 - [minulo](https://minulo.app/en/) - App for iPhone, Android and Mac that hides Instagram Reels, YouTube Shorts and other short-video feeds while messages, search and regular videos keep working. ([Read more](/details/minulo.md)) `Freemium` `Apple Devices` `Social Media`
 - [Moom](https://manytricks.com/moom/) - Mac utility for moving and zooming windows into saved layouts. ([Read more](/details/moom.md)) `Mac App`
+- [MPPView](https://mppview.com/) - Browser viewer for Microsoft Project .mpp and Primavera .xer files with a Gantt chart, task grid and critical path, for people who receive schedules but do not own Project. Works on Mac. ([Read more](/details/mppview.md)) `Web App` `Freemium`
 - [NetNewsWire](https://netnewswire.com/) - Free, open-source RSS reader for Mac and iOS. ([Read more](/details/netnewswire.md)) `Open Source` `RSS`
 - [NewsBlur](https://www.newsblur.com/) - Open-source RSS reader that can train filters from stories you like. ([Read more](/details/newsblur.md)) `Open Source` `Freemium` `RSS`
 - [Numi](https://numi.app/) - Text-based calculator that handles units, currencies and variables. ([Read more](/details/numi.md)) `Mac App`
@@ -399,6 +403,7 @@ A curated directory of software products built and run by independent makers and
 - [pico.sh](https://pico.sh/) - Small hosted services for publishing blogs, pastes and sites over SSH. ([Read more](/details/pico-sh.md)) `Open Source`
 - [Publii](https://getpublii.com/) - Open-source desktop CMS that generates static websites. ([Read more](/details/publii.md)) `Open Source`
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) - Writing software for long documents such as novels and theses. ([Read more](/details/scrivener.md))
+- [TrimGuard KDP](https://trimguard.deepfundai.com/) - TrimGuard KDP checks the PDF of an Amazon KDP paperback for bleed, gutter and margin errors and rebuilds a corrected file in the browser, without uploading it. The full-book check and the first 5 repaired pages are free. Not affiliated with Amazon. ([Read more](/details/trimguard-kdp.md)) `Freemium` `Privacy`
 - [Ulysses](https://ulysses.app/) - Markdown-based writing app for Mac, iPad and iPhone. ([Read more](/details/ulysses.md)) `Apple Devices`
 - [Vale](https://vale.sh/) - Command-line prose linter that enforces a writing style guide. ([Read more](/details/vale.md)) `Open Source`
 - [Write.as](https://write.as/) - Minimalist publishing platform for writers. ([Read more](/details/write-as.md)) `Freemium` `Blogging`
