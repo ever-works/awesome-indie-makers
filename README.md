@@ -4,16 +4,16 @@ A curated directory of software products built and run by independent makers and
 
 ## 📑 Table of Contents
 
-- [AI Tools (27)](#ai-tools)
+- [AI Tools (29)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
 - [Design & Media (30)](#design--media)
 - [Developer Tools (62)](#developer-tools)
-- [Education (19)](#education)
-- [Finance & Business (28)](#finance--business)
-- [Marketing & SEO (44)](#marketing--seo)
-- [Other Software (29)](#other-software)
-- [Productivity (62)](#productivity)
+- [Education (20)](#education)
+- [Finance & Business (29)](#finance--business)
+- [Marketing & SEO (45)](#marketing--seo)
+- [Other Software (30)](#other-software)
+- [Productivity (63)](#productivity)
 - [Writing & Content (19)](#writing--content)
 
 
@@ -30,6 +30,7 @@ A curated directory of software products built and run by independent makers and
 - [Interior AI](https://interiorai.com/) - Generates redesigned room images from a photo of an existing room. ([Read more](/details/interior-ai.md)) `Image Generation`
 - [Jan](https://jan.ai/) - Open-source desktop app that runs language models offline. ([Read more](/details/jan.md)) `Open Source`
 - [kdpbook.io](https://kdpbook.io/) - AI studio that produces print-ready files and covers for Amazon KDP books. ([Read more](/details/kdpbook-io.md)) `Freemium` `AI-Powered`
+- [kwant](https://kwant.si) - Open-source, self-hosted team of AI agents that share chats, hand work to each other, run scheduled routines and ask before risky steps. ([Read more](/details/kwant.md)) `Open Source` `Self-Hosted` `AI-Powered` `Desktop App`
 - [LM Studio](https://lmstudio.ai/) - Desktop app for downloading and running language models on your own computer. ([Read more](/details/lm-studio.md)) `Freemium` `Desktop App`
 - [Msty](https://msty.ai/) - Desktop chat client for local and online language models. ([Read more](/details/msty.md)) `Freemium` `Desktop App`
 - [Namelix](https://namelix.com/) - Generates short brandable business names from keywords. ([Read more](/details/namelix.md))
@@ -41,6 +42,7 @@ A curated directory of software products built and run by independent makers and
 - [SiteGPT](https://sitegpt.ai/) - Customer support chatbot trained on a website's content. ([Read more](/details/sitegpt.md)) `Freemium` `Support`
 - [Superwhisper](https://superwhisper.com/) - Mac dictation app that transcribes speech with on-device or cloud models. ([Read more](/details/superwhisper.md)) `Freemium` `Mac App`
 - [Tactiq](https://tactiq.io/) - Transcribes online meetings in the browser and summarises them. ([Read more](/details/tactiq.md)) `Freemium`
+- [Take Dictation](https://takedictation.com/) - Mac dictation app that turns English speech into text at the cursor. Speech is processed on the Mac and never uploaded, and cleanup follows fixed rules instead of an AI rewrite. ([Read more](/details/take-dictation.md)) `Mac App` `Privacy`
 - [TattooTryOn](https://tattootryon.app/) - App to preview tattoo designs on your skin and generate new ones. ([Read more](/details/tattootryon.md)) `Freemium`
 - [Tweenery](https://tweenery.com/) - Builds Instagram carousels and TikTok slideshows from an idea. ([Read more](/details/tweenery.md)) `Freemium` `Social Media`
 - [Typebot](https://typebot.com/) - Open-source chatbot and conversational form builder. ([Read more](/details/typebot.md)) `Open Source` `Freemium`
@@ -210,6 +212,7 @@ A curated directory of software products built and run by independent makers and
 - [NOVIP](https://novip.site/) - Free toolbox of about 100 browser tools for university students, for PDFs, ID photos, images, spreadsheets, grade calculations and thesis formatting, with no sign-up and files processed in the browser where possible. ([Read more](/details/novip.md)) `Open Source` `Privacy` `Web App`
 - [Readlang](https://readlang.com/) - Language-learning tool that translates words while you read web pages. ([Read more](/details/readlang.md)) `Freemium`
 - [Satori Reader](https://www.satorireader.com/) - Graded Japanese reading material with audio and inline explanations. ([Read more](/details/satori-reader.md)) `Freemium`
+- [SkillXM (练学宝)](https://www.skillxm.cn/) - Chinese web tools for primary-school practice: math worksheets, handwriting copybooks, mental arithmetic, poem dictation and unit tests, with PDF export. ([Read more](/details/skillxm.md)) `Web App` `Freemium`
 - [Total TypeScript](https://www.totaltypescript.com/) - Training courses and tutorials on TypeScript. ([Read more](/details/total-typescript.md))
 - [WaniKani](https://www.wanikani.com/) - Spaced-repetition service for learning Japanese kanji and vocabulary. ([Read more](/details/wanikani.md))
 
@@ -240,6 +243,7 @@ A curated directory of software products built and run by independent makers and
 - [Payhip](https://payhip.com/) - Storefront for selling digital downloads, courses and memberships. ([Read more](/details/payhip.md))
 - [Plutio](https://www.plutio.com/) - All-in-one tool for freelancers covering projects, invoices and proposals. ([Read more](/details/plutio.md)) `Freemium`
 - [Portfolio Performance](https://www.portfolio-performance.info/) - Open-source tool for calculating the performance of an investment portfolio. ([Read more](/details/portfolio-performance.md))
+- [QuickSinq](https://quicksinq.com/) - Brings PayPal Business activity into Wave Accounting. Transactions wait for review before they are posted, and PayPal fees are recorded separately from sales. ([Read more](/details/quicksinq.md)) `Web App`
 - [Tapetide](https://tapetide.com/) - Stock research for Indian markets with a screener, financials and an assistant. ([Read more](/details/tapetide.md)) `Freemium`
 - [Tiller](https://tiller.com/) - Feeds bank transactions into Google Sheets or Excel templates for budgeting. ([Read more](/details/tiller.md))
 - [Wealthfolio](https://wealthfolio.app/) - Private, open-source desktop app for tracking investment portfolios. ([Read more](/details/wealthfolio.md)) `Open Source`
@@ -269,6 +273,7 @@ A curated directory of software products built and run by independent makers and
 - [Mixpost](https://mixpost.app/) - Self-hosted social media management and scheduling software. ([Read more](/details/mixpost.md)) `Open Source` `Self-Hosted` `Freemium` `Social Media`
 - [Nightwatch](https://nightwatch.io/) - Rank tracking and site audit tool for SEO. ([Read more](/details/nightwatch.md)) `SEO`
 - [Nolt](https://nolt.io/) - Simple feedback board where customers vote on feature ideas. ([Read more](/details/nolt.md))
+- [Overdrive Lab Agent](https://overdrivelab.com/agents) - Connector that lets an AI app draft, review, schedule and publish social posts for a brand on X, Facebook, Instagram, Threads and Bluesky, then report how they did. ([Read more](/details/overdrive-lab-agent.md)) `Social Media` `Scheduling` `AI-Powered`
 - [Pingroupie](https://pingroupie.com/) - Pinterest pin scheduler with approval before publishing. ([Read more](/details/pingroupie.md)) `Freemium` `Scheduling`
 - [Postiz](https://postiz.com/) - Open-source social media scheduler for many networks. ([Read more](/details/postiz.md)) `Open Source` `Freemium` `Social Media`
 - [Publer](https://publer.com/) - Social media scheduler and analytics tool for several networks. ([Read more](/details/publer.md)) `Freemium` `Social Media` `Scheduling`
@@ -294,6 +299,7 @@ A curated directory of software products built and run by independent makers and
 ## Other Software
 
 - [addy.io](https://addy.io/) - Anonymous email alias service that forwards messages to your real inbox. ([Read more](/details/addy-io.md)) `Open Source` `Freemium` `Privacy`
+- [AI Health Export](https://www.aihealthexport.com/) - iPhone and iPad app that exports Apple Health data to CSV files, with an optional paid AI chat about the data that runs on Google Gemini. ([Read more](/details/ai-health-export.md)) `Apple Devices` `Freemium`
 - [Audiobookshelf](https://www.audiobookshelf.org/) - Self-hosted server for audiobooks and podcasts. ([Read more](/details/audiobookshelf.md)) `Open Source` `Self-Hosted`
 - [Cachecool](https://cache.cool/) - Website builder for small businesses with templates and custom domains. ([Read more](/details/cachecool.md)) `Freemium`
 - [Carrd](https://carrd.com/) - Builder for simple one-page sites with a free tier. ([Read more](/details/carrd.md))
@@ -382,6 +388,7 @@ A curated directory of software products built and run by independent makers and
 - [Things](https://culturedcode.com/things/) - Task manager for Mac, iPhone and iPad. ([Read more](/details/things.md)) `Apple Devices`
 - [Timing](https://timingapp.com/) - Automatic time tracker for Mac that records app and website use. ([Read more](/details/timing.md)) `Mac App`
 - [tingdo](https://tingdo.app/) - Task manager based on the Getting Things Done method. ([Read more](/details/tingdo.md)) `Freemium`
+- [Tini Apps](https://runlumi.app/apps/) - Collection of small offline-first iOS and Android utility apps (21 live on App Store, 4 live on Google Play including Flipdeck, Spendbook, DeskBreak, and IEPBinder) that work without Wi-Fi, accounts, ads, or third-party trackers. ([Read more](/details/tini-apps.md)) `Apple Devices` `Privacy`
 - [Tot](https://tot.rocks/) - Small Mac and iOS app that holds seven colour-coded text dots for quick notes. ([Read more](/details/tot.md)) `Mac App`
 - [Typora](https://typora.io/) - Markdown editor that renders as you type in a single view. ([Read more](/details/typora.md))
 - [VeloSign](https://velosign.pages.dev/) - iPhone app that signs and fills PDFs on the device, scans paper signatures, moves files to a computer over local Wi-Fi and adds a SHA-256 certificate of completion. ([Read more](/details/velosign.md)) `Freemium` `Apple Devices` `Privacy`
