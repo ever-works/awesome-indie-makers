@@ -7,13 +7,13 @@ A curated directory of software products built and run by independent makers and
 - [AI Tools (29)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
-- [Design & Media (30)](#design--media)
+- [Design & Media (32)](#design--media)
 - [Developer Tools (62)](#developer-tools)
 - [Education (20)](#education)
 - [Finance & Business (29)](#finance--business)
 - [Marketing & SEO (45)](#marketing--seo)
 - [Other Software (30)](#other-software)
-- [Productivity (63)](#productivity)
+- [Productivity (64)](#productivity)
 - [Writing & Content (19)](#writing--content)
 
 
@@ -97,6 +97,7 @@ A curated directory of software products built and run by independent makers and
 
 ## Design & Media
 
+- [aiclip](https://clippingaifree.com/) - Free browser-local long-video clipper (MP4/WebM/MOV to 9:16/1:1/16:9) using Web Audio RMS peaks and optional Canvas scene-cut detection, plus copy-ready FFmpeg commands. Zero uploads, no signup, no watermark. ([Read more](/details/aiclip.md)) `Web App` `Privacy`
 - [Ardour](https://ardour.org/) - Open-source digital audio workstation for recording, editing and mixing. ([Read more](/details/ardour.md)) `Open Source`
 - [Bannerbear](https://www.bannerbear.com/) - API and no-code tool that generates images and videos from templates. ([Read more](/details/bannerbear.md)) `API` `Image Generation`
 - [Cap](https://cap.so/) - Open-source screen recorder with instant shareable links. ([Read more](/details/cap.md)) `Open Source` `Freemium`
@@ -116,6 +117,7 @@ A curated directory of software products built and run by independent makers and
 - [Photopea](https://www.photopea.com/) - Browser-based image editor that opens PSD, Sketch and other design files. ([Read more](/details/photopea.md)) `Web App`
 - [Picmal](https://picmal.app/) - Mac app for converting and compressing images, video and audio offline. ([Read more](/details/picmal.md)) `Mac App`
 - [Placid](https://placid.app/) - Template-based generator for marketing images, videos and PDFs through an API. ([Read more](/details/placid.md)) `API` `Image Generation`
+- [PlotBed Studio](https://plot.deepfundai.com/) - Free browser-local SVG and Hershey font to zero-heat pen-plotter G-code generator with 2D safety simulator, cutter/wiper keep-out checks, and Z+15mm dry-run for 3D printers. ([Read more](/details/plotbed-studio.md)) `Web App` `Privacy`
 - [Presentify](https://presentifyapp.com/) - Mac app for drawing and highlighting on screen during presentations. ([Read more](/details/presentify.md)) `Mac App`
 - [Realtime Colors](https://www.realtimecolors.com/) - Previews colour and font choices on a live example page. ([Read more](/details/realtime-colors.md)) `Freemium` `Web App`
 - [Reaper](https://www.reaper.fm/) - Digital audio workstation with a discounted licence for small users. ([Read more](/details/reaper.md))
@@ -381,6 +383,7 @@ A curated directory of software products built and run by independent makers and
 - [SavvyCal](https://savvycal.com/) - Meeting scheduling tool that overlays the invitee's calendar on yours. ([Read more](/details/savvycal.md)) `Freemium` `Scheduling`
 - [Scribbble](https://www.scribbble.app/) - Screen annotation app for presenters and educators. ([Read more](/details/scribbble.md)) `Mac App`
 - [Sidefill](https://apps.apple.com/app/id6830004679) - Safari extension for the iPhone Duo that lays out phone-width pages across the full outer display while keeping links and buttons clear of Safari's side controls. ([Read more](/details/sidefill.md)) `Apple Devices` `Privacy`
+- [Sidefill Clear](https://apps.apple.com/app/id6848483855) - iPhone Safari extension that blocks ad scripts, ad images, and trackers locally using bundled EasyList and EasyPrivacy rules, without user accounts or analytics SDKs. ([Read more](/details/sidefill-clear.md)) `Apple Devices` `Privacy`
 - [Soulver](https://soulver.app/) - Notepad-style calculator that understands text and numbers together. ([Read more](/details/soulver.md)) `Mac App`
 - [Super Productivity](https://super-productivity.com/) - Open-source to-do app with time tracking and issue tracker integrations. ([Read more](/details/super-productivity.md)) `Open Source` `Freemium`
 - [Tally](https://tally.so/) - Form builder that works like a document and has a free plan. ([Read more](/details/tally.md)) `Freemium` `Forms`
