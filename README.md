@@ -307,6 +307,7 @@ A curated directory of software products built and run by independent makers and
 - [Carrd](https://carrd.com/) - Builder for simple one-page sites with a free tier. ([Read more](/details/carrd.md))
 - [ComplyOnSite](https://complyonsite.com/) - Health, safety and environmental compliance software for UK construction contractors. ([Read more](/details/complyonsite.md)) `Freemium`
 - [Cryptomator](https://cryptomator.org/) - Open-source client-side encryption for files stored in cloud services. ([Read more](/details/cryptomator.md)) `Open Source` `Freemium`
+- [HaoTongCha (号通查)](https://524900.xyz/) - Chinese pre-submission format checker for phone-number two-element (name + mobile) and legal-representative number verification, with appeal-material guidance; checks run locally in the browser and only flag format problems, without deciding whether a name and number match. ([Read more](/details/haotongcha.md)) `Web App` `Privacy`
 - [Hevy](https://www.hevyapp.com/) - Workout logging app with routines and social sharing. ([Read more](/details/hevy.md))
 - [Kavita](https://www.kavitareader.com/) - Self-hosted server for reading comics, manga and books. ([Read more](/details/kavita.md)) `Open Source` `Self-Hosted`
 - [KeePassXC](https://keepassxc.org/) - Open-source password manager that stores vaults locally. ([Read more](/details/keepassxc.md))
