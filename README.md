@@ -7,8 +7,8 @@ A curated directory of software products built and run by independent makers and
 - [AI Tools (29)](#ai-tools)
 - [Analytics (24)](#analytics)
 - [Communication (16)](#communication)
-- [Design & Media (32)](#design--media)
-- [Developer Tools (62)](#developer-tools)
+- [Design & Media (33)](#design--media)
+- [Developer Tools (63)](#developer-tools)
 - [Education (20)](#education)
 - [Finance & Business (29)](#finance--business)
 - [Marketing & SEO (45)](#marketing--seo)
@@ -119,6 +119,7 @@ A curated directory of software products built and run by independent makers and
 - [Placid](https://placid.app/) - Template-based generator for marketing images, videos and PDFs through an API. ([Read more](/details/placid.md)) `API` `Image Generation`
 - [PlotBed Studio](https://plot.deepfundai.com/) - Free browser-local SVG and Hershey font to zero-heat pen-plotter G-code generator with 2D safety simulator, cutter/wiper keep-out checks, and Z+15mm dry-run for 3D printers. ([Read more](/details/plotbed-studio.md)) `Web App` `Privacy`
 - [Presentify](https://presentifyapp.com/) - Mac app for drawing and highlighting on screen during presentations. ([Read more](/details/presentify.md)) `Mac App`
+- [ProjectionMaps Studio](https://projectionmaps.com/) - Free browser tool for projection mapping: fit pictures and video to a wall, box or house front. ([Read more](/details/projectionmaps-studio.md)) `Web App` `Privacy`
 - [Realtime Colors](https://www.realtimecolors.com/) - Previews colour and font choices on a live example page. ([Read more](/details/realtime-colors.md)) `Freemium` `Web App`
 - [Reaper](https://www.reaper.fm/) - Digital audio workstation with a discounted licence for small users. ([Read more](/details/reaper.md))
 - [Refto](https://refto.one/) - Mac library for collected references (images, videos, PDFs and web pages) that finds items by what they show and say, with AI that runs on the Mac and a browser extension to save from the web. ([Read more](/details/refto.md)) `Mac App` `AI-Powered` `Screenshots` `Privacy`
@@ -162,6 +163,7 @@ A curated directory of software products built and run by independent makers and
 - [Honeybadger](https://www.honeybadger.io/) - Error tracking, uptime and cron monitoring for web applications. ([Read more](/details/honeybadger.md)) `Error Tracking` `Monitoring`
 - [htmx](https://htmx.org/) - Small library that adds AJAX, WebSockets and server-sent events to HTML through attributes. ([Read more](/details/htmx.md)) `Open Source`
 - [HTTP Toolkit](https://httptoolkit.com/) - Open-source tool for intercepting, inspecting and mocking HTTP traffic. ([Read more](/details/http-toolkit.md))
+- [IAP Screenshot Check](https://iapscreenshot.com/) - Client-side App Store Connect in-app purchase review screenshot validator checking pixel dimensions, format, and transparency across six Apple platforms. ([Read more](/details/iap-screenshot-check.md)) `Apple Devices` `Screenshots` `Privacy` `Web App`
 - [Kaleidoscope](https://kaleidoscope.app/) - Mac app for comparing files, folders and images, and for resolving merge conflicts. ([Read more](/details/kaleidoscope.md)) `Mac App`
 - [Kirby](https://getkirby.com/) - File-based CMS with a customisable editing panel. ([Read more](/details/kirby.md)) `Open Source`
 - [Litestream](https://litestream.io/) - Streams SQLite database changes to cloud storage for continuous backup and restore. ([Read more](/details/litestream.md)) `Open Source`
