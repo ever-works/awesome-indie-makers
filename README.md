@@ -27,6 +27,7 @@ A curated directory of software products built and run by independent makers and
 - [Cleanvoice](https://cleanvoice.ai/) - Removes filler words and mouth sounds from audio recordings. ([Read more](/details/cleanvoice.md)) `Freemium` `Podcasts`
 - [Communicate](https://communicate.so/) - AI support agent that answers customers from your help content, runs only the tasks you allow and hands off to a teammate when a person is needed. ([Read more](/details/communicate.md)) `AI-Powered` `Support` `Web App`
 - [DocsBot](https://docsbot.ai/) - Builds AI chatbots from documentation and knowledge bases. ([Read more](/details/docsbot.md)) `Freemium` `AI-Powered` `Support`
+-  [dpeakm](https://dpeakm.com/)  -  Indie-built  AI  daily  briefing  and  verified  free-credits  guides  (Chinese),  updated  daily.
 - [Headshot Pro](https://www.headshotpro.com/) - Creates professional headshots from selfies using AI. ([Read more](/details/headshot-pro.md)) `AI-Powered` `Image Generation`
 - [Interior AI](https://interiorai.com/) - Generates redesigned room images from a photo of an existing room. ([Read more](/details/interior-ai.md)) `Image Generation`
 - [Jan](https://jan.ai/) - Open-source desktop app that runs language models offline. ([Read more](/details/jan.md)) `Open Source`
