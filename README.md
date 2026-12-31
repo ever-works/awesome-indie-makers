@@ -4,17 +4,17 @@ A curated directory of software products built and run by independent makers and
 
 ## 📑 Table of Contents
 
-- [AI Tools (32)](#ai-tools)
+- [AI Tools (33)](#ai-tools)
 - [Analytics (25)](#analytics)
 - [Communication (17)](#communication)
-- [Design & Media (35)](#design--media)
+- [Design & Media (36)](#design--media)
 - [Developer Tools (64)](#developer-tools)
-- [Education (22)](#education)
+- [Education (23)](#education)
 - [Finance & Business (31)](#finance--business)
-- [Marketing & SEO (46)](#marketing--seo)
+- [Marketing & SEO (47)](#marketing--seo)
 - [Other Software (40)](#other-software)
-- [Productivity (71)](#productivity)
-- [Writing & Content (20)](#writing--content)
+- [Productivity (73)](#productivity)
+- [Writing & Content (21)](#writing--content)
 
 
 ## AI Tools
@@ -33,6 +33,7 @@ A curated directory of software products built and run by independent makers and
 - [Jan](https://jan.ai/) - Open-source desktop app that runs language models offline. ([Read more](/details/jan.md)) `Open Source`
 - [kdpbook.io](https://kdpbook.io/) - AI studio that produces print-ready files and covers for Amazon KDP books. ([Read more](/details/kdpbook-io.md)) `Freemium` `AI-Powered`
 - [kwant](https://kwant.si) - Open-source, self-hosted team of AI agents that share chats, hand work to each other, run scheduled routines and ask before risky steps. ([Read more](/details/kwant.md)) `Open Source` `Self-Hosted` `AI-Powered` `Desktop App`
+- [Lapel](https://lapelshot.com/) - AI professional and LinkedIn headshots from one selfie. It edits your real photo instead of training a model, and packs are paid once with no subscription. ([Read more](/details/lapel.md)) `Image Generation` `Web App`
 - [LM Studio](https://lmstudio.ai/) - Desktop app for downloading and running language models on your own computer. ([Read more](/details/lm-studio.md)) `Freemium` `Desktop App`
 - [Msty](https://msty.ai/) - Desktop chat client for local and online language models. ([Read more](/details/msty.md)) `Freemium` `Desktop App`
 - [Namelix](https://namelix.com/) - Generates short brandable business names from keywords. ([Read more](/details/namelix.md))
@@ -135,6 +136,7 @@ A curated directory of software products built and run by independent makers and
 - [Shotcut](https://www.shotcut.org/) - Open-source cross-platform video editor. ([Read more](/details/shotcut.md)) `Open Source`
 - [Shots](https://shots.so/) - Web app that builds styled mockups from screenshots. ([Read more](/details/shots.md)) `Screenshots`
 - [ShowShark Studio](https://showshark.app/studio/) - Mac media server that streams production footage such as BRAW, R3D, ProRes and MXF to Apple devices. ([Read more](/details/showshark-studio.md)) `Mac App` `Apple Devices`
+- [StencilMint](https://stencilmint.com/) - Turns a photo into a clean Line, Shaded or Solid stencil for tattoo artists, painters and makers, then prints it at exact size or exports PNG, SVG and PDF. ([Read more](/details/stencilmint.md)) `Freemium` `Web App`
 - [TinyPNG](https://tinypng.com/) - Web service for compressing PNG, JPEG and WebP images. ([Read more](/details/tinypng.md)) `Freemium` `Web App`
 - [Vidmoat](https://vidmoat.com/) - Agentic AI video editor: describe the video and its agent edits your footage on a real, editable timeline. ([Read more](/details/vidmoat.md)) `AI-Powered` `Freemium` `Web App`
 
@@ -214,6 +216,7 @@ A curated directory of software products built and run by independent makers and
 - [Egghead](https://egghead.io/) - Short video courses for web developers. ([Read more](/details/egghead.md))
 - [Epic React](https://www.epicreact.dev/) - Workshop-style course on building React applications. ([Read more](/details/epic-react.md))
 - [Execute Program](https://www.executeprogram.com/) - Interactive lessons on programming languages that review material with spaced repetition. ([Read more](/details/execute-program.md))
+- [Favola](https://favo.la/) - Makes personalized storybooks for children, written and illustrated by AI in one or two of twelve languages. Creating and previewing is free; the finished book is sold as a PDF or a printed hardcover. ([Read more](/details/favola.md)) `Freemium` `Web App`
 - [Frontend Mentor](https://www.frontendmentor.io/) - Coding challenges with design files for practising front-end skills. ([Read more](/details/frontend-mentor.md))
 - [JLPT Read](https://jlptread.com/) - Graded Japanese reading library for JLPT N5 to N1 learners, with spoken audio, optional furigana, kanji stroke animations and printable worksheets, on the web, iOS and Android. ([Read more](/details/jlpt-read.md)) `Freemium`
 - [Keybr](https://www.keybr.com/) - Typing practice site that adapts lessons to your weak keys. ([Read more](/details/keybr.md)) `Open Source`
@@ -306,6 +309,7 @@ A curated directory of software products built and run by independent makers and
 - [SocialClaw](https://getsocialclaw.com/) - Schedules and publishes posts to many networks through dashboard, API or CLI. ([Read more](/details/socialclaw.md)) `Freemium` `Social Media` `Scheduling`
 - [Sofia](https://www.sofia-post.com/en) - Draft social updates from project photos with AI and schedule them across networks from one calendar. ([Read more](/details/sofia.md)) `Freemium` `AI-Powered` `Social Media`
 - [SpeedCurve](https://www.speedcurve.com/) - Web performance monitoring and Core Web Vitals tracking. ([Read more](/details/speedcurve.md)) `Monitoring`
+- [Spotter](https://meetspotter.com/) - Finds posts where people ask for a product like yours on Hacker News, Bluesky, GitHub issues and forums, scores buying intent and drafts a reply you post yourself. ([Read more](/details/spotter.md)) `Web App` `Social Media`
 - [Testimonial.to](https://testimonial.to/) - Collects video and text testimonials from customers and displays them on a site. ([Read more](/details/testimonial-to.md)) `Freemium`
 - [Tolt](https://tolt.com/) - Affiliate program software for SaaS products that use Stripe or Paddle. ([Read more](/details/tolt.md)) `Freemium`
 - [Typefully](https://typefully.com/) - Writing and scheduling tool for X, LinkedIn and other social posts. ([Read more](/details/typefully.md)) `Freemium` `Social Media` `Scheduling`
@@ -372,6 +376,7 @@ A curated directory of software products built and run by independent makers and
 - [Feedbin](https://feedbin.com/) - Hosted RSS reader with newsletters, search and a public API. ([Read more](/details/feedbin.md)) `Open Source` `RSS`
 - [FileToLink](https://filetolink.app/) - Turn any file into a link; recipients need no account. Free up to 10 MB, paid plans from $3/month. ([Read more](/details/filetolink.md)) `Freemium` `Web App`
 - [Focusmate](https://www.focusmate.com/) - Online coworking service that pairs you with a partner for a focused session. ([Read more](/details/focusmate.md)) `Freemium`
+- [Folia for Mac](https://www.foliapad.com/) - Markdown editor for Mac that opens notes in place and can keep a note floating above other apps. ([Read more](/details/folia-for-mac.md)) `Desktop App` `Mac App`
 - [Forest](https://www.forestapp.cc/) - Focus timer app that grows a virtual tree while you stay off your phone. ([Read more](/details/forest.md))
 - [Formspark](https://formspark.io/) - Form backend for static websites that collects submissions without server code. ([Read more](/details/formspark.md)) `API` `Forms`
 - [Formspree](https://formspree.io/) - Form backend that handles submissions from static sites. ([Read more](/details/formspree.md)) `Open Source` `Freemium` `API` `Forms`
@@ -385,6 +390,7 @@ A curated directory of software products built and run by independent makers and
 - [Karakeep](https://karakeep.com/) - Self-hostable bookmark manager that tags and summarises saved links. ([Read more](/details/karakeep.md)) `Open Source` `Self-Hosted` `Freemium`
 - [Keyboard Maestro](https://www.keyboardmaestro.com/) - Mac automation tool that triggers macros from hotkeys, schedules and events. ([Read more](/details/keyboard-maestro.md)) `Mac App`
 - [Klakk](https://tryklakk.com/) - Desktop app that plays mechanical keyboard sounds as you type on Mac or Windows, with 14 sound packs you can preview in the browser. ([Read more](/details/klakk.md)) `Desktop App` `Mac App`
+- [LabelTrim Pro](https://labeltrim.deepfundai.com/) - Crops mixed US Letter and A4 shipping label PDFs to 4x6 inch thermal labels locally in the browser with zero file uploads. Five watermark-free single-label exports a day are free; a one-time Lifetime Pro license adds merged batches and 4x6 SKU pick lists. ([Read more](/details/labeltrim-pro.md)) `Freemium` `Web App` `Privacy`
 - [Linkwarden](https://linkwarden.app/) - Collaborative bookmark manager that archives pages you save. ([Read more](/details/linkwarden.md)) `Open Source` `Self-Hosted`
 - [LookAway](https://lookaway.com/) - Break reminder app for Mac that eases eye strain. ([Read more](/details/lookaway.md)) `Mac App`
 - [Lunar](https://lunar.fyi/) - Mac app for controlling external monitor brightness and volume from the keyboard. ([Read more](/details/lunar.md)) `Open Source` `Mac App`
@@ -445,6 +451,7 @@ A curated directory of software products built and run by independent makers and
 - [Micro.blog](https://micro.blog/) - Blogging and social timeline platform where posts can be hosted on your own domain. ([Read more](/details/micro-blog.md)) `Blogging`
 - [pico.sh](https://pico.sh/) - Small hosted services for publishing blogs, pastes and sites over SSH. ([Read more](/details/pico-sh.md)) `Open Source`
 - [Publii](https://getpublii.com/) - Open-source desktop CMS that generates static websites. ([Read more](/details/publii.md)) `Open Source`
+- [Puzzlesmithy](https://puzzlesmithy.com/) - Makes print-ready Amazon KDP puzzle books (word search, crossword, sudoku, mazes and more) with a matching cover and a check against KDP's print rules. ([Read more](/details/puzzlesmithy.md)) `Freemium` `Web App`
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) - Writing software for long documents such as novels and theses. ([Read more](/details/scrivener.md))
 - [TrimGuard KDP](https://trimguard.deepfundai.com/) - TrimGuard KDP checks the PDF of an Amazon KDP paperback for bleed, gutter and margin errors and rebuilds a corrected file in the browser, without uploading it. The full-book check and the first 5 repaired pages are free. Not affiliated with Amazon. ([Read more](/details/trimguard-kdp.md)) `Freemium` `Privacy`
 - [Ulysses](https://ulysses.app/) - Markdown-based writing app for Mac, iPad and iPhone. ([Read more](/details/ulysses.md)) `Apple Devices`
