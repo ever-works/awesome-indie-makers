@@ -11,7 +11,7 @@ A curated directory of software products built and run by independent makers and
 - [Developer Tools (64)](#developer-tools)
 - [Education (23)](#education)
 - [Finance & Business (31)](#finance--business)
-- [Marketing & SEO (47)](#marketing--seo)
+- [Marketing & SEO (48)](#marketing--seo)
 - [Other Software (40)](#other-software)
 - [Productivity (73)](#productivity)
 - [Writing & Content (21)](#writing--content)
@@ -296,6 +296,7 @@ A curated directory of software products built and run by independent makers and
 - [Pingroupie](https://pingroupie.com/) - Pinterest pin scheduler with approval before publishing. ([Read more](/details/pingroupie.md)) `Freemium` `Scheduling`
 - [Postiz](https://postiz.com/) - Open-source social media scheduler for many networks. ([Read more](/details/postiz.md)) `Open Source` `Freemium` `Social Media`
 - [Publer](https://publer.com/) - Social media scheduler and analytics tool for several networks. ([Read more](/details/publer.md)) `Freemium` `Social Media` `Scheduling`
+- [QueryLatch](https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester) - A free browser tool for Google Ads managers to check which searches a negative keyword could exclude. Paid offline editions support repeat reviews and agency reporting. ([Read more](/details/querylatch.md)) `Freemium` `Web App`
 - [Rewardful](https://www.rewardful.com/) - Affiliate and referral tracking for SaaS businesses that bill through Stripe. ([Read more](/details/rewardful.md))
 - [Screaming Frog](https://www.screamingfrog.co.uk/) - Desktop website crawler for technical SEO audits. ([Read more](/details/screaming-frog.md)) `SEO`
 - [SellerMind](https://thesellermind.com/) - Etsy SEO research tool with keyword data and listing optimisation. ([Read more](/details/sellermind.md)) `Freemium` `SEO`
