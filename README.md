@@ -4,16 +4,16 @@ A curated directory of software products built and run by independent makers and
 
 ## 📑 Table of Contents
 
-- [AI Tools (33)](#ai-tools)
+- [AI Tools (34)](#ai-tools)
 - [Analytics (25)](#analytics)
 - [Communication (17)](#communication)
 - [Design & Media (36)](#design--media)
 - [Developer Tools (64)](#developer-tools)
-- [Education (23)](#education)
-- [Finance & Business (31)](#finance--business)
+- [Education (24)](#education)
+- [Finance & Business (32)](#finance--business)
 - [Marketing & SEO (48)](#marketing--seo)
 - [Other Software (40)](#other-software)
-- [Productivity (73)](#productivity)
+- [Productivity (76)](#productivity)
 - [Writing & Content (21)](#writing--content)
 
 
@@ -40,6 +40,7 @@ A curated directory of software products built and run by independent makers and
 - [Open WebUI](https://openwebui.com/) - Self-hosted web interface for chatting with local and hosted language models. ([Read more](/details/open-webui.md)) `Open Source` `Self-Hosted`
 - [PDF.ai](https://pdf.ai/) - Lets you ask questions about PDF documents in a chat. ([Read more](/details/pdf-ai.md))
 - [Photo AI](https://photoai.com/) - Generates photos of a person from a trained AI model of their face. ([Read more](/details/photo-ai.md)) `AI-Powered` `Image Generation`
+- [Plura](https://askplura.com/) - Browser extension that sends one prompt to your own ChatGPT, Claude, Gemini, Perplexity, Grok and DeepSeek accounts and shows the answers side by side. ([Read more](/details/plura.md)) `AI-Powered` `Freemium` `Privacy`
 - [QuestionPunk](https://www.questionpunk.com/) - Surveys and AI-moderated interviews with follow-up questions. ([Read more](/details/questionpunk.md)) `Freemium` `AI-Powered`
 - [Rytr](https://rytr.me/) - AI relationship manager for professionals that gathers client context from email, chat, calendars and meeting notes into briefs, prepares meetings and drafts follow-ups. ([Read more](/details/rytr.md)) `Freemium` `AI-Powered`
 - [Saavos](https://saavos.com/) - Website chatbot that answers visitors from your own pages, scrolls them to the matching section and logs each question. ([Read more](/details/saavos.md)) `Freemium` `AI-Powered` `Support` `Web App`
@@ -226,6 +227,7 @@ A curated directory of software products built and run by independent makers and
 - [Mochi](https://mochi.cards/) - Spaced-repetition flashcard app that uses Markdown cards. ([Read more](/details/mochi.md)) `Freemium`
 - [Monkeytype](https://monkeytype.com/) - Minimalist typing test with many customisation options. ([Read more](/details/monkeytype.md)) `Open Source`
 - [NOVIP](https://novip.site/) - Free toolbox of about 100 browser tools for university students, for PDFs, ID photos, images, spreadsheets, grade calculations and thesis formatting, with no sign-up and files processed in the browser where possible. ([Read more](/details/novip.md)) `Open Source` `Privacy` `Web App`
+- [PairSubs](https://pairsubs.com/) - Dual subtitles for Netflix and YouTube: the language you are learning and your own on screen together, with tap-a-word meanings and saved words. ([Read more](/details/pairsubs.md)) `Freemium`
 - [Readlang](https://readlang.com/) - Language-learning tool that translates words while you read web pages. ([Read more](/details/readlang.md)) `Freemium`
 - [Satori Reader](https://www.satorireader.com/) - Graded Japanese reading material with audio and inline explanations. ([Read more](/details/satori-reader.md)) `Freemium`
 - [SkillXM (练学宝)](https://www.skillxm.cn/) - Chinese web tools for primary-school practice: math worksheets, handwriting copybooks, mental arithmetic, poem dictation and unit tests, with PDF export. ([Read more](/details/skillxm.md)) `Web App` `Freemium`
@@ -255,6 +257,7 @@ A curated directory of software products built and run by independent makers and
 - [Lunch Money](https://lunchmoney.app/) - Personal finance and budgeting app with multi-currency support. ([Read more](/details/lunch-money.md))
 - [MimikFlow](https://mimikflow.com/) - AI tool that automates LinkedIn prospecting and follow-ups. ([Read more](/details/mimikflow.md)) `AI-Powered`
 - [Monica](https://www.monicahq.com/) - Open-source personal relationship manager for remembering details about people. ([Read more](/details/monica.md)) `Open Source`
+- [Otter Ledger](https://otter-books-app.apps.grok.bot) - Browser app that matches USDC and USDT payments on six blockchains to freelance invoices and keeps the ledger on your own device. ([Read more](/details/otter-ledger.md)) `Web App` `Freemium`
 - [Outseta](https://www.outseta.com/) - Combined billing, CRM, email and support tools for subscription software startups. ([Read more](/details/outseta.md))
 - [Paperkeep](https://paperkeep.be/) - Browser extension that downloads subscription invoices and renames them for your accountant. ([Read more](/details/paperkeep.md))
 - [Payhip](https://payhip.com/) - Storefront for selling digital downloads, courses and memberships. ([Read more](/details/payhip.md))
@@ -401,6 +404,7 @@ A curated directory of software products built and run by independent makers and
 - [MindNode](https://www.mindnode.com/) - Mind-mapping app for Mac, iPhone and iPad. ([Read more](/details/mindnode.md)) `Apple Devices`
 - [Miniflux](https://miniflux.app/) - Minimalist, self-hostable RSS reader written in Go. ([Read more](/details/miniflux.md)) `Open Source` `Self-Hosted` `RSS`
 - [minulo](https://minulo.app/en/) - App for iPhone, Android and Mac that hides Instagram Reels, YouTube Shorts and other short-video feeds while messages, search and regular videos keep working. ([Read more](/details/minulo.md)) `Freemium` `Apple Devices` `Social Media`
+- [MinuteRoles](https://minuteroles.com/) - Job feed read straight from company career pages (Greenhouse, Ashby, Lever, Workday), with the date each role was first seen and a ghost-job score. ([Read more](/details/minuteroles.md)) `Web App` `Freemium` `API`
 - [Moom](https://manytricks.com/moom/) - Mac utility for moving and zooming windows into saved layouts. ([Read more](/details/moom.md)) `Mac App`
 - [MPPView](https://mppview.com/) - Browser viewer for Microsoft Project .mpp and Primavera .xer files with a Gantt chart, task grid and critical path, for people who receive schedules but do not own Project. Works on Mac. ([Read more](/details/mppview.md)) `Web App` `Freemium`
 - [My OpenKit](https://inspirationlab.pengyifan-kiko.chatgpt.site/openkit) - iPhone and iPad app that extracts single files from ZIP, RAR and 7z archives, with a free ZIP viewer in the browser. ([Read more](/details/my-openkit.md)) `Apple Devices` `Privacy`
@@ -422,6 +426,7 @@ A curated directory of software products built and run by independent makers and
 - [Sidebar Kit](https://sidebarkit.com/) - Small Google Workspace add-ons for Sheets, Docs, Slides, Forms and Gmail, each doing one job from the sidebar. ([Read more](/details/sidebar-kit.md)) `Freemium` `Web App`
 - [Sidefill](https://apps.apple.com/app/id6830004679) - Safari extension for the iPhone Duo that lays out phone-width pages across the full outer display while keeping links and buttons clear of Safari's side controls. ([Read more](/details/sidefill.md)) `Apple Devices` `Privacy`
 - [Sidefill Clear](https://apps.apple.com/app/id6848483855) - iPhone Safari extension that blocks ad scripts, ad images, and trackers locally using bundled EasyList and EasyPrivacy rules, without user accounts or analytics SDKs. ([Read more](/details/sidefill-clear.md)) `Apple Devices` `Privacy`
+- [SoberScroll](https://soberscroll.com/) - Blocks Reels, Shorts, distracting apps and adult sites on Mac, Windows, Linux, Chrome and Firefox, with an optional Strict mode that is hard to undo. ([Read more](/details/soberscroll.md)) `Desktop App` `Privacy` `Freemium`
 - [Soulver](https://soulver.app/) - Notepad-style calculator that understands text and numbers together. ([Read more](/details/soulver.md)) `Mac App`
 - [SteelFlow](https://ultratechai.net/steelflow/) - Checks IFC exports of steel structure models (tested with Tekla Structures exports) and returns a QA report of model errors that affect quantities, an RFQ-ready material take-off in Excel and a cutting and nesting plan. First check free for one model up to 200 t per company. For business customers. ([Read more](/details/steelflow.md)) `Web App`
 - [Super Productivity](https://super-productivity.com/) - Open-source to-do app with time tracking and issue tracker integrations. ([Read more](/details/super-productivity.md)) `Open Source` `Freemium`
@@ -432,6 +437,7 @@ A curated directory of software products built and run by independent makers and
 - [tingdo](https://tingdo.app/) - Task manager based on the Getting Things Done method. ([Read more](/details/tingdo.md)) `Freemium`
 - [Tini Apps](https://runlumi.app/apps/) - Collection of small offline-first iOS and Android utility apps (21 live on App Store, 4 live on Google Play including Flipdeck, Spendbook, DeskBreak, and IEPBinder) that work without Wi-Fi, accounts, ads, or third-party trackers. ([Read more](/details/tini-apps.md)) `Apple Devices` `Privacy`
 - [Tot](https://tot.rocks/) - Small Mac and iOS app that holds seven colour-coded text dots for quick notes. ([Read more](/details/tot.md)) `Mac App`
+- [Tournament Schedule Generator](https://turnierplan.pitufo-holdings.de/en/tournament-schedule-generator/) - Web planner for sports days and club tournaments. It turns a list of 4 to 64 teams into a schedule with groups, knockout round, fields, start times and referees, as PDF and Excel. ([Read more](/details/tournament-schedule-generator.md)) `Freemium` `Web App` `Scheduling`
 - [Typora](https://typora.io/) - Markdown editor that renders as you type in a single view. ([Read more](/details/typora.md))
 - [VeloSign](https://velosign.pages.dev/) - iPhone app that signs and fills PDFs on the device, scans paper signatures, moves files to a computer over local Wi-Fi and adds a SHA-256 certificate of completion. ([Read more](/details/velosign.md)) `Freemium` `Apple Devices` `Privacy`
 - [Wallabag](https://wallabag.org/) - Self-hostable read-it-later app that saves article text for offline reading. ([Read more](/details/wallabag.md))
