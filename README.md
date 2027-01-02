@@ -328,6 +328,7 @@ A curated directory of software products built and run by independent makers and
 - [ComplyOnSite](https://complyonsite.com/) - Health, safety and environmental compliance software for UK construction contractors. ([Read more](/details/complyonsite.md)) `Freemium`
 - [CoreView](https://coreview.acgao.com/) - IP camera viewer for Mac, iPhone, iPad, Apple TV and Vision Pro, with ONVIF, RTSP and UniFi Protect support. ([Read more](/details/coreview.md)) `Mac App` `Apple Devices`
 - [Cryptomator](https://cryptomator.org/) - Open-source client-side encryption for files stored in cloud services. ([Read more](/details/cryptomator.md)) `Open Source` `Freemium`
+- [HaoTongCha (号通查)](https://524900.xyz/) - Chinese pre-submission format checker for phone-number two-element (name + mobile) and legal-representative number verification, with appeal-material guidance; checks run locally in the browser and only flag format problems, without deciding whether a name and number match. ([Read more](/details/haotongcha.md)) `Web App` `Privacy`
 - [Died Here: Troll Game](https://diedhere-ak6.pages.dev/) - Trap-filled platform game for iPhone and iPad with 120 levels and a party mode for 2 to 8 players. ([Read more](/details/died-here.md)) `Apple Devices`
 - [Hevy](https://www.hevyapp.com/) - Workout logging app with routines and social sharing. ([Read more](/details/hevy.md))
 - [Kavita](https://www.kavitareader.com/) - Self-hosted server for reading comics, manga and books. ([Read more](/details/kavita.md)) `Open Source` `Self-Hosted`
